@@ -1,0 +1,23 @@
+VIDEO SETUP GUIDE (assets/videos/)
+==================================
+
+Already included inside this ZIP and ready to play:
+- monster-commercial.mp4       (from Roriguez_FinalExam.mp4)
+- squash-and-stretch.mp4       (from Rodriguez_SquashAndStretch.mp4)
+- bouncing-ball.mp4            (from Rodriguez_04_LabAct0001-0068.mp4)
+- analog-clock.mp4             (from Rodriguez_04LabAct1.mp4)
+- wireframe-cube.mp4           (from Rodriguez_03_LabExer1.mp4)
+
+Large screen-recording videos excluded from the ZIP to keep the download fast and GitHub-friendly (poster thumbnails are already included!).
+To enable instant video playback locally, copy these files from your PC into assets/videos/ and rename them as follows:
+
+1. Rodriguez_02_Performance_Task_1.mp4 -> street-race-midnight-run.mp4
+2. Rodriguez_04_Lab_2.mp4              -> shaded-cube.mp4
+3. Rodriguez_04_TP1.mp4                -> 3d-pyramid-transforms.mp4
+4. Rodriguez_05_PerformanceTask1.mp4   -> 3d-multi-block-prism.mp4
+5. Rodriguez_05LabExer1.mp4            -> 3d-polygon-tunnel.mp4
+6. Rodriguez_01_LabExer1.mp4           -> turtle-graphics.mp4
+
+Note for GitHub Pages deployment:
+GitHub has a 100 MB limit per file (Rodriguez_02_Performance_Task_1.mp4 is 164 MB).
+Compress large MP4s using HandBrake / CapCut (720p H.264) before pushing to GitHub.
